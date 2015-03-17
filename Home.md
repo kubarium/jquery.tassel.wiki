@@ -39,7 +39,7 @@ hr{
   width:300px;
 }
 ```
-
+----------
 Tassel your `<hr>` here!
 
 ```
@@ -50,6 +50,7 @@ Tassel your `<hr>` here!
 ``` 
 so you get ![](http://s6.postimg.org/76toamyip/hr_0.gif)
 
+----------
 If you want a middle section that goes between the end tassels and the hr to be as wide as its parent's width then
 ```
   $('#hr_1').tassel({
@@ -60,6 +61,7 @@ If you want a middle section that goes between the end tassels and the hr to be 
 ```
 to get ![](http://s6.postimg.org/ozf8iifr5/hr_1.gif)
 
+----------
 How about some diagonal image as hr? Do this
 ```
   $('#hr_2').tassel({
@@ -71,6 +73,7 @@ How about some diagonal image as hr? Do this
 ```
 to achieve this : ![](http://s6.postimg.org/csg3eoz7l/hr_2.gif)
 
+----------
 What if you want only the end parts but no middle?
 ```
   $('#hr_3').tassel({
@@ -82,6 +85,7 @@ What if you want only the end parts but no middle?
 ```
 will result in  ![](http://s6.postimg.org/vytahvfp9/hr_3.gif)
 
+----------
 Finally, 
 ```
   $('#hr_4').tassel({
