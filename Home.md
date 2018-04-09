@@ -2,18 +2,18 @@ Tassel is a jQuery plugin to turn your `<hr>` tag into something like this :
 
 ![Tasselled hr tag](http://s6.postimg.org/3v6rmm98h/tassel.gif)
 
-##Dependency
+## Dependency
 
 jQuery 1.x or 2.x depending on how you want to handle error events.
 
-##Bits
+## Bits
 
 * tassel_left : Required | Path to your image file for left tassel
 * tassel_right : Required | Path to your image file for right tassel
 * tassel_middle : Optional | Path to your image file for middle part
 * repetition : Optional | Number of repetitions if your hr has fancy middle part and it has to match the end parts
 
-##Usage
+## Usage
 
 There are 2 modes. One is the basic left-middle-right setup and the other one is with defining the number of repetitions for the middle section but essentially both modes are pretty much the same. Let's assume the following is our HTML and CSS :
 
@@ -100,7 +100,7 @@ will let your hr occupy as much space as possible taking into account a number o
 ![](http://s6.postimg.org/eo2vpuo1t/hr_4.gif)
 
 
-##Handling Errors
+## Handling Errors
 
 Set up for errors if configuration is wrong or images are not available
 ```
@@ -118,7 +118,7 @@ During tasseling :
 	* tassel : "left" | "middle" | "right" depending on which one has failed
 	* path : indicating the path you provided
 
-##Browser Support
+## Browser Support
 
 * Microsoft Internet Explorer 9 + 
 * Google Chrome 
@@ -128,7 +128,7 @@ During tasseling :
 * iOS
 * Android
 
-##Why?
+## Why?
 
 Because using `<hr>` is more semantic than using
 
