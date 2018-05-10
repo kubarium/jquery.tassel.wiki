@@ -1,6 +1,6 @@
 Tassel is a jQuery plugin to turn your `<hr>` tag into something like this :
 
-![Tasselled hr tag](http://s6.postimg.org/3v6rmm98h/tassel.gif)
+![Tasselled hr tag](http://s6.postimg.cc/3v6rmm98h/tassel.gif)
 
 ## Dependency
 
@@ -44,60 +44,60 @@ Tassel your `<hr>` here!
 
 ```
   $('#hr_0').tassel({
-    "tassel_left": "http://s6.postimg.org/wo98awxml/33_left.png",
-    "tassel_right": "http://s6.postimg.org/vbrj91071/33_right.png"
+    "tassel_left": "http://s6.postimg.cc/wo98awxml/33_left.png",
+    "tassel_right": "http://s6.postimg.cc/vbrj91071/33_right.png"
   });
 ``` 
-so you get ![](http://s6.postimg.org/76toamyip/hr_0.gif)
+so you get ![](http://s6.postimg.cc/76toamyip/hr_0.gif)
 
 ----------
 If you want a middle section that goes between the end tassels and the hr to be as wide as its parent's width then
 ```
   $('#hr_1').tassel({
-    "tassel_left": "http://s6.postimg.org/wo98awxml/33_left.png",
-    "tassel_right": "http://s6.postimg.org/vbrj91071/33_right.png",
-    "tassel_middle": "http://s6.postimg.org/yu3j5f131/line.png"
+    "tassel_left": "http://s6.postimg.c/wo98awxml/33_left.png",
+    "tassel_right": "http://s6.postimg.cc/vbrj91071/33_right.png",
+    "tassel_middle": "http://s6.postimg.cc/yu3j5f131/line.png"
   });
 ```
-to get ![](http://s6.postimg.org/ozf8iifr5/hr_1.gif)
+to get ![](http://s6.postimg.cc/ozf8iifr5/hr_1.gif)
 
 ----------
 How about some diagonal image as hr? Do this
 ```
   $('#hr_2').tassel({
-    "tassel_left": "http://s6.postimg.org/5avteymnx/diagonal_left.png",
-    "tassel_middle": "http://s6.postimg.org/vh0e3cqbh/diagonal_middle.png",
-    "tassel_right": "http://s6.postimg.org/3x8rxecsd/diagonal_right.png",
+    "tassel_left": "http://s6.postimg.cc/5avteymnx/diagonal_left.png",
+    "tassel_middle": "http://s6.postimg.cc/vh0e3cqbh/diagonal_middle.png",
+    "tassel_right": "http://s6.postimg.cc/3x8rxecsd/diagonal_right.png",
     "repetition": 10
   });
 ```
-to achieve this : ![](http://s6.postimg.org/csg3eoz7l/hr_2.gif)
+to achieve this : ![](http://s6.postimg.cc/csg3eoz7l/hr_2.gif)
 
 ----------
 What if you want only the end parts but no middle?
 ```
   $('#hr_3').tassel({
-    "tassel_left": "http://s6.postimg.org/5avteymnx/diagonal_left.png",
-    "tassel_right": "http://s6.postimg.org/3x8rxecsd/diagonal_right.png",
-    "tassel_middle": "http://s6.postimg.org/vh0e3cqbh/diagonal_middle.png",
+    "tassel_left": "http://s6.postimg.cc/5avteymnx/diagonal_left.png",
+    "tassel_right": "http://s6.postimg.cc/3x8rxecsd/diagonal_right.png",
+    "tassel_middle": "http://s6.postimg.cc/vh0e3cqbh/diagonal_middle.png",
     "repetition": 0
   });
 ```
-will result in  ![](http://s6.postimg.org/vytahvfp9/hr_3.gif)
+will result in  ![](http://s6.postimg.cc/vytahvfp9/hr_3.gif)
 
 ----------
 Finally, 
 ```
   $('#hr_4').tassel({
-    "tassel_left": "http://s6.postimg.org/5avteymnx/diagonal_left.png",
-    "tassel_right": "http://s6.postimg.org/3x8rxecsd/diagonal_right.png",
-    "tassel_middle": "http://s6.postimg.org/vh0e3cqbh/diagonal_middle.png",
+    "tassel_left": "http://s6.postimg.cc/5avteymnx/diagonal_left.png",
+    "tassel_right": "http://s6.postimg.cc/3x8rxecsd/diagonal_right.png",
+    "tassel_middle": "http://s6.postimg.cc/vh0e3cqbh/diagonal_middle.png",
     "repetition": -1
   });
 ```
 will let your hr occupy as much space as possible taking into account a number of middle part so the diagonal pattern can match both ends. See :
 
-![](http://s6.postimg.org/eo2vpuo1t/hr_4.gif)
+![](http://s6.postimg.cc/eo2vpuo1t/hr_4.gif)
 
 
 ## Handling Errors
@@ -134,8 +134,8 @@ Because using `<hr>` is more semantic than using
 
 ```
 <div>
-	  <img src="http://s6.postimage.org/wo98awxml/33_left.png" width="134" height="30"/>
-	  <img src="http://s6.postimage.org/yu3j5f131/line.png" width="500" height="30"/>
-	  <img src="http://s6.postimage.org/vbrj91071/33_right.png" width="134" height="30"/>
+	  <img src="http://s6.postimage.cc/wo98awxml/33_left.png" width="134" height="30"/>
+	  <img src="http://s6.postimage.cc/yu3j5f131/line.png" width="500" height="30"/>
+	  <img src="http://s6.postimage.cc/vbrj91071/33_right.png" width="134" height="30"/>
 </div>
 ```
